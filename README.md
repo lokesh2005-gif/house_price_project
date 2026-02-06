@@ -30,7 +30,8 @@ Features Used
 How to Run the Project
 1. Clone this repository:
    ```bash
-   git clone https://github.com//lokesh2005-gif/house_price_project.git
+  git clone https://github.com/lokesh2005-gif/house_price_project.git
 2. Run the Python script:
 
 python house_price.py
+
